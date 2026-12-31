@@ -1,7 +1,7 @@
 # Project Memory — PDF Toolkit
 
 > Canonical working memory for this repository. Read this first in any new session.
-> Source of truth: `02-PDF-TOOLKIT-AUTONOMOUS-BUILD-v2.md` (the autonomous build spec).
+> Source of truth: `docs/development/BUILD_SPEC.md` (the build spec).
 
 ## 1. Mission
 Autonomously build a complete, tested, production-buildable **MVP** of a **local-first Windows PDF toolkit**.
